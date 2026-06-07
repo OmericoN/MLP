@@ -36,6 +36,3 @@ class Layer:
         self.weights -= learning_rate * dW
         self.bias -= learning_rate * db
         return delta_prev
-
-    def getA(self):
-        return self.A
